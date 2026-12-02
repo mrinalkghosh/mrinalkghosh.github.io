@@ -70,7 +70,7 @@
           <p>I received my PhD from <a href="https://www.ttic.edu/" title="Toyota Technological Institute at Chicago">TTIC</a> in 2025, advised by <a class="person" href="https://home.ttic.edu/~madhurt/">Madhur Tulsiani</a>. I did my M.Tech. at IIT Kanpur with <a class="person" href="https://www.cse.iitk.ac.in/users/satyadev/">Satyadev Nandakumar</a>.</p>
           <ul class="profile-links" aria-label="Contact and documents">
             <li><span class="visually-hidden">Email </span>mrinalkantig [at] iisc [dot] ac [dot] in</li>
-            <li><a href="files/cv.pdf">CV <span class="file-info">(Nov 2026, PDF)</span></a></li>
+            <li><a href="files/cv.pdf">CV <span class="file-info">(PDF)</span></a></li>
             <li><a href="https://arxiv.org/abs/2508.21327">PhD thesis</a></li>
           </ul>
         </div>
@@ -88,14 +88,12 @@
           <li class="entry">
             <div class="imprint"><time datetime="2026-11-24">2026</time><span>Preprint</span></div>
             <div class="work">
-              <h3><a href="https://arxiv.org/abs/2611.32030">An Inverse-Square Gain over Threshold Rounding at Bounded Degree: Reasonable Boolean 2-CSPs and Beyond</a></h3>
+              <h3><a href="https://arxiv.org/abs/2611.32030">Inverse-Linear and Inverse-Square Gains over Threshold Rounding at Bounded Degree: Reasonable Boolean 2-CSPs and Beyond</a></h3>
               <p class="authors">Mrinalkanti Ghosh</p>
               <details class="synopsis" id="synopsis-bounded-degree-rounding">
                 <summary>Synopsis<span class="visually-hidden"> of the bounded-degree threshold rounding paper</span></summary>
-                <p>For reasonable binary Boolean CSPs with at most <var>d</var> constraints per variable, I improve the guaranteed additive gain over Gaussian rounding at fixed, bounded thresholds from <span class="math">Ω(1/(<var>d</var><sup>4</sup>(log <var>d</var>)<sup>7/2</sup>))</span> to <span class="math">Ω(1/<var>d</var><sup>2</sup>)</span>, measured as a fraction of total constraint weight.
-                  The algorithm uses local improvement with carefully chosen Gaussian thresholds and a rule for processing variables.</p>
-                <p>For weighted Max {1,2}-Horn-SAT, I give the first bounded-degree improvement over its sharp unrestricted ratio <span class="math"><var>α</var><sub>H</sub> ≈ 0.94616</span>. The algorithm achieves <span class="math"><var>α</var><sub>H</sub> + Ω(1/<var>d</var><sup>2</sup>)</span> in expectation.
-                  Positive binary disjunctions with unit clauses of either sign admit the same gain over their own sharp ratio. For weighted Max 2-SAT, the bound removes the earlier <span class="math">log <var>d</var></span> loss.</p>
+                <p>Let <var>d</var> be the maximum number of constraints containing any variable. For weighted Max {1,2}-Horn-SAT, I give the first bounded-degree improvement over its unrestricted approximation ratio <span class="math"><var>α</var><sub>H</sub> ≈ 0.94616</span>, achieving <span class="math"><var>α</var><sub>H</sub> + Ω(1/<var>d</var>)</span> in expectation. For weighted Max 2-SAT, the gain over the LLZ ratio improves from <span class="math">Ω(1/(<var>d</var><sup>2</sup> log <var>d</var>))</span> to <span class="math">Ω(1/<var>d</var>)</span>. The same aligned-threshold result gives an inverse-linear gain over the unrestricted ratio for positive binary disjunctions with unit clauses of either sign.</p>
+                <p>For binary Boolean CSPs with reasonable semidefinite solutions and fixed, bounded thresholds, I improve the guaranteed additive gain over Gaussian rounding from <span class="math">Ω(1/(<var>d</var><sup>4</sup>(log <var>d</var>)<sup>7/2</sup>))</span> to <span class="math">Ω(1/<var>d</var><sup>2</sup>)</span>, measured as a fraction of the total weight of binary constraints. This inverse-square guarantee extends to solutions with regular boundary geometry, a weaker condition than reasonableness.</p>
               </details>
             </div>
           </li>
