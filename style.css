@@ -95,7 +95,7 @@ nav a:hover, footer a:hover { color: var(--wine); text-decoration: underline; }
   grid-template-areas:
     "identity portrait"
     "description portrait";
-  grid-template-columns: minmax(0, 1fr) clamp(11rem, 20vw, 13.5rem);
+  grid-template-columns: minmax(0, 1fr) clamp(11rem, 23vw, 13.5rem);
   gap: 1.4rem clamp(1.75rem, 4vw, 3.5rem);
 }
 .identity { grid-area: identity; }
@@ -124,16 +124,14 @@ h1 {
   object-position: 50% 0%;
   border-radius: 2px;
 }
-.profile-description {
-  grid-area: description;
-  margin: 0;
-}
+.profile-description { grid-area: description; }
 .profile-description, .bio {
   max-width: 70ch;
   font-size: 1.175rem;
   line-height: 1.49;
 }
-.bio p { margin: 0.82rem 0 0; }
+.profile-description p { margin: 0; }
+.profile-description p + p { margin-top: 0.82rem; }
 .person { white-space: nowrap; }
 .profile-emails {
   display: grid;
@@ -257,18 +255,31 @@ footer a { font: 0.98rem var(--sans); }
   background: var(--paper);
 }
 
+@media (max-width: 55rem) {
+  .profile-intro {
+    grid-template-areas:
+      "identity identity"
+      "description portrait";
+    row-gap: 1rem;
+  }
+  .portrait-frame {
+    place-self: stretch end;
+    aspect-ratio: 4 / 5;
+    max-width: 100%;
+  }
+}
 @media (max-width: 46rem) {
   .page { width: calc(100% - 3rem); }
   h1 { font-size: clamp(2.55rem, 7.5vw, 3.5rem); }
   .entry { grid-template-columns: 4.7rem minmax(0, 1fr); }
 }
-@media (max-width: 38rem) {
+@media (max-width: 40rem) {
   .profile-intro { display: flow-root; }
   .identity { margin-bottom: 1rem; }
   .portrait-frame {
     float: right;
     width: clamp(5.25rem, 28vw, 9.5rem);
-    aspect-ratio: 4 / 5;
+    aspect-ratio: 3 / 4;
     margin: 0 0 0.5rem clamp(0.7rem, 3vw, 1.1rem);
   }
 }
