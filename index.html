@@ -110,13 +110,15 @@
           <li class="entry">
             <div class="imprint"><time datetime="2026">2026</time><span>Preprint</span></div>
             <div class="work">
-              <h3><a href="https://arxiv.org/abs/2611.08836">Hardness of Approximation for Polynomial Optimization over Sphere for Linear Programming Relaxation Hierarchy</a></h3>
+              <h3><a href="https://arxiv.org/abs/2611.08836v2">Random Harmonics and LP Integrality Gaps for Polynomial Optimization on the Sphere</a></h3>
               <p class="authors">Mrinalkanti Ghosh</p>
               <details class="synopsis" id="synopsis-moment-lp">
-                <summary>Synopsis<span class="visually-hidden"> of the moment LP paper</span></summary>
-                <p>Let <var>P</var> be a random spherical harmonic of even degree <span class="math"><var>d</var> ≥ 2</span> in <var>n</var> variables. Fix <span class="math"><var>C</var> &gt; 0</span> and a positive multiple <var>q</var> of <span class="math">2<var>d</var></span> with <span class="math"><var>q</var> ≤ <var>n</var></span>.
-                  This work proves a degree-<var>q</var> moment LP integrality gap of <span class="math">Ω<sub><var>d</var>,<var>C</var></sub>((<var>n</var>/<var>q</var>)<sup><var>d</var>/2 − 1/2</sup> / √(<var>q</var> log <var>n</var>))</span> for maximizing <span class="math">|<var>P</var>|</span> on the unit sphere.
-                  For any family of at most <span class="math"><var>n</var><sup><var>Cq</var></sup></span> valid polynomial tests of degree at most <var>q</var> chosen independently of <var>P</var>, the gap holds with high probability over <var>P</var>. The LP bound is the relaxed optimum for <span class="math"><var>P</var><sup><var>q</var>/<var>d</var></sup></span> raised to the power <span class="math"><var>d</var>/<var>q</var></span>.</p>
+                <summary>Synopsis<span class="visually-hidden"> of the paper on random harmonics and LP integrality gaps</span></summary>
+                <p>Let <var>P</var> be a homogeneous polynomial of even degree <span class="math"><var>d</var> ≥ 2</span> in <var>n</var> variables. The degree-<var>q</var> sum-of-squares (SoS) algorithm approximates the maximum of <span class="math">|<var>P</var>|</span> on the unit sphere within a factor of <span class="math">O<sub><var>d</var></sub>((<var>n</var>/<var>q</var>)<sup><var>d</var>/2 − 1</sup>)</span> in <span class="math"><var>n</var><sup>O(<var>q</var>)</sup></span> time, where <span class="math"><var>q</var> ≤ <var>n</var></span> is a positive multiple of <span class="math">2<var>d</var></span>.
+                  For fixed <span class="math"><var>d</var> ≥ 4</span> and <var>q</var>, earlier results on random tensors imply an SoS integrality gap of at least <span class="math"><var>n</var><sup><var>d</var>/4 − 1/2 − <var>ε</var></sup></span> for every fixed <span class="math"><var>ε</var> &gt; 0</span>.</p>
+                <p>This work gives tight bounds for linear programs (LPs) with <var>M</var> inequalities on moments through degree <var>q</var> chosen independently of <var>P</var>. Both SoS and the LP bound <span class="math"><var>P</var><sup><var>q</var>/<var>d</var></sup></span> and raise the result to the power <span class="math"><var>d</var>/<var>q</var></span>.
+                  For fixed <var>d</var> and <var>q</var>, the smallest worst-case integrality gap is <span class="math">Θ<sub><var>d</var>,<var>q</var></sub>(<var>n</var><sup>(<var>d</var> − 1)/2</sup> / √(log <var>M</var>))</span> when <span class="math"><var>C</var><sub><var>d</var>,<var>q</var></sub> log <var>n</var> ≤ log <var>M</var> ≤ <var>n</var></span>. Matching the SoS guarantee requires exponentially many such inequalities, even as <var>q</var> grows.</p>
+                <p>These LP bounds are an intermediate step. This work develops tools for analyzing powers of random spherical harmonics with the goal of proving an SoS integrality gap that matches the algorithm’s guarantee.</p>
               </details>
             </div>
           </li>
